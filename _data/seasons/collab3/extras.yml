@@ -1,0 +1,87 @@
+ligtasks:
+  - id: 1
+    title: "1st Ligtask Challenge"
+    nomination: "1st Nominations"
+    mechanics: "Balance inside the dome while stacking four red cups, then place the tower on the podium. Fastest Kapamilya and Kapuso get immunity."
+    results:
+      kapuso:
+        - { name: Raheel, time: "31 secs", result: winner }
+        - { name: Anthony, time: "1 min 40 secs", result: completed }
+        - { name: Bela, time: null, result: failed }
+        - { name: Ethan, time: null, result: failed }
+        - { name: Lans, time: null, result: failed }
+        - { name: Nicole, time: null, result: failed }
+        - { name: Mikee, time: null, result: failed }
+        - { name: Winwyn, time: null, result: failed }
+      kapamilya:
+        - { name: Shea, time: "1 min 25 secs", result: winner }
+        - { name: Jeo, time: "1 min 49 secs", result: completed }
+        - { name: Cianne, time: "13 mins 18 secs", result: completed }
+        - { name: Gehlee, time: null, result: failed }
+        - { name: Nathan, time: null, result: failed }
+        - { name: Primo, time: null, result: failed }
+        - { name: Calix, time: null, result: failed }
+        - { name: Robbie, time: null, result: failed }
+
+  - id: 2
+    title: "2nd Ligtask Challenge"
+    nomination: "2nd Nominations"
+    mechanics: "Stack numbered blocks on a rotating platform. Highest score wins immunity for each side."
+    results:
+      kapuso:
+        - { name: Lans, score: 335, result: winner }
+        - { name: Raheel, score: 330 }
+        - { name: Nicole, score: 260 }
+        - { name: Anthony, score: 250 }
+        - { name: Mikee, score: 215 }
+        - { name: Winwyn, score: 155 }
+        - { name: Bela, score: 140 }
+      kapamilya:
+        - { name: Jeo, score: 325, result: winner }
+        - { name: Primo, score: 315 }
+        - { name: Shea, score: 305 }
+        - { name: Nathan, score: 290 }
+        - { name: Cianne, score: 205 }
+        - { name: Gehlee, score: 160 }
+
+sponsored_tasks:
+  - id: 1
+    sponsor: "Bioderm Freshen"
+    title: "Refreshingly Handa Puzzle Challenge"
+    mechanics: "Housemates are split into 4 pairs. Each pair has 12 seconds to memorize a Bioderm Freshen box, then find the correct puzzle pieces on the wall to complete the picture. Fastest pair wins."
+    teams:
+      - { name: "Fresh Pair GehIO", members: ["Gehlee", "Jeo"] }
+      - { name: "Fresh Pair YzaHeel", members: ["Yza", "Raheel"] }
+      - { name: "Fresh Pair Twins", members: ["Nathan", "Winwyn"] }
+      - { name: "Fresh Pair BeMo", members: ["Bela", "Primo"] }
+    result: "Twins won with 1 min. 48 secs."
+    date: "2026-11-25"
+
+  - id: 2
+    sponsor: "Energen"
+    title: "Fill the Energen Cup Challenge"
+    mechanics: "Teams compete in an Energen-themed activity (details from episode)."
+    teams:
+      - { name: "Team Vanilla", members: ["Jeo", "Cianne", "Raheel", "Nicole"] }
+      - { name: "Team Chocolate", members: ["Primo", "Gehlee", "Anthony", "Bela"] }
+    result: "Team Chocolate won with 2 mins. 9 secs."
+    date: "2026-12-02"
+
+maya:
+  - date: "2026-11-22"
+    total_savings: 100000.00
+    note: "PHP 50,000 raised, doubled to PHP 100,000."
+    decision: save
+    interest_earned: null
+
+  - date: "2026-11-29"
+    total_savings: 150230.36
+    interest_earned: 230.36
+    added: 50000.00
+    decision: save
+    daily_interest:
+      - { day: 7, amount: 32.94 }
+      - { day: 6, amount: 32.93 }
+      - { day: 5, amount: 32.92 }
+      - { day: 4, amount: 32.91 }
+      - { day: 3, amount: 32.90 }
