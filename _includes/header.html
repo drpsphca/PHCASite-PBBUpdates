@@ -50,9 +50,9 @@
       <a href="{{ '/' | append: season | append: '/housemates/' | relative_url }}">Housemates</a>
       <a href="{{ '/' | append: season | append: '/nominations/' | relative_url }}">Nominations</a>
       <a href="{{ '/' | append: season | append: '/tasks/' | relative_url }}">Weekly Tasks</a>
-    {% endif %}
-    {% if season == "collab3" %}
-      <a href="{{ '/collab3/extras/' | relative_url }}">Extras</a>
+        {% if season == "collab3" %}
+          <a href="{{ '/collab3/extras/' | relative_url }}">Extras</a>
+        {% endif %}
     {% endif %}
     <a href="{{ '/announcements' | relative_url }}">Announcements</a>
     <label>
