@@ -3,12 +3,12 @@ title: "Pinoy Big Brother: Collab 3.0"
 short_title: "PBB Collab 3.0"
 premiere: "2026-10-24"
 # finale: "null"
-days: 42
+days: 43
 status: live          # live | eviction_open | ended
 voting_open: false
-current_week: 6
-current_day: 42
-updated_at: "2026-12-04T12:45:00+08:00"
+current_week: 7
+current_day: 43
+updated_at: "2026-12-05T01:55:00+08:00"
 # winner: tbd
 hosts:
 - Bianca Gonzalez
