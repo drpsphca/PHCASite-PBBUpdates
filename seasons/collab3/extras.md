@@ -44,10 +44,23 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
     <h4>{{ m.team_a }} {{ m.score_a }} – {{ m.score_b }} {{ m.team_b }}</h4>
     <div class="tally-grid">
       {% for r in m.rounds %}
-      <article class="tally-card">
-        <h3>{{ r.a }} vs {{ r.b }}</h3>
-        <p class="tally-label">{{ r.a_score }} – {{ r.b_score }}</p>
-      </article>
+        {% if r.a_score > r.b_score %}
+          {% assign winner = "a" %}
+        {% elsif r.b_score > r.a_score %}
+          {% assign winner = "b" %}
+        {% else %}
+          {% assign winner = "tie" %}
+        {% endif %}
+        <article class="tally-card {% if winner == 'tie' %}tally-safe{% else %}tally-ligtask-winner{% endif %}">
+          <h3>{{ r.a }}</h3>
+          <p class="tally-label">{{ r.a_score }}</p>
+          {% if winner == "a" %}{% include status-badge.html status="winner" %}{% elsif winner == "tie" %}{% include status-badge.html status="safe" %}{% else %}{% include status-badge.html status="failed" %}{% endif %}
+        </article>
+        <article class="tally-card {% if winner == 'tie' %}tally-safe{% else %}tally-ligtask-failed{% endif %}">
+          <h3>{{ r.b }}</h3>
+          <p class="tally-label">{{ r.b_score }}</p>
+          {% if winner == "b" %}{% include status-badge.html status="winner" %}{% elsif winner == "tie" %}{% include status-badge.html status="safe" %}{% else %}{% include status-badge.html status="failed" %}{% endif %}
+        </article>
       {% endfor %}
     </div>
   </article>
