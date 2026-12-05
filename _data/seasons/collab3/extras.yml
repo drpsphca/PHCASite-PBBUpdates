@@ -51,20 +51,20 @@ ligtasks:
     groups:
       - name: "Team Banana"
         members: ["Yza", "Eugene", "Mikee", "Lorelaine"]
-        place: 4
+        place: 4th
       - name: "Team OOOOO...Range Warriors"
         members: ["Daniela", "Victoria", "Lans", "Nathan"]
-        place: 2
+        place: 2nd
       - name: "Team Pink Pour"
         members: ["Bela", "Gehlee", "Raheel", "Race"]
-        place: 5
+        place: 5th
         eliminated: true
       - name: "Team Vines"
         members: ["Victoria", "Jeo", "Anthony", "Lexi"]
-        place: 1
+        place: 1st
       - name: "Team Ubebe"
         members: ["Shea", "Primo", "Allen", "Winwyn"]
-        place: 3
+        place: 3rd
     result: "Team Vines finished 1st. Team Pink Pour finished last and is eliminated from Part 2."
 
 sponsored_tasks:
