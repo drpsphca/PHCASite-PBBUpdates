@@ -99,20 +99,16 @@ sponsored_tasks:
     date: "2026-12-04"
 
 maya:
-  - date: "2026-11-22"
-    total_savings: 100000.00
+  - id: 1
+    date: "2026-11-22"
+    total_savings: "100,000.00"
     note: "PHP 50,000 raised, doubled to PHP 100,000."
     decision: save
     interest_earned: null
 
-  - date: "2026-11-29"
-    total_savings: 150230.36
-    interest_earned: 230.36
-    added: 50000.00
+  - id: 2
+    date: "2026-11-29"
+    total_savings: "150,230.36"
+    interest_earned: "230.36"
+    added: "50,000.00"
     decision: save
-    daily_interest:
-      - { day: 7, amount: 32.94 }
-      - { day: 6, amount: 32.93 }
-      - { day: 5, amount: 32.92 }
-      - { day: 4, amount: 32.91 }
-      - { day: 3, amount: 32.90 }

@@ -385,6 +385,22 @@ html[data-theme="dark"] .badge-to_next_round {
   margin: 8px 0 0;
   font-size: 0.9rem;
 }
+.maya-date {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+.maya-box strong {
+  font-size: 1.35rem;
+  display: block;
+  margin-top: 2px;
+}
+.maya-label {
+  font-size: 0.8rem;
+}
+@media (max-width: 600px) {
+  .maya-box strong { font-size: 1.2rem; }
+}
 @media (max-width: 600px) {
   .maya-row { flex-direction: column; }
 }
