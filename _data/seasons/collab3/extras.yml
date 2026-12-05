@@ -66,6 +66,38 @@ ligtasks:
         members: ["Shea", "Primo", "Allen", "Winwyn"]
         place: 3rd
     result: "Team Vines finished 1st. Team Pink Pour finished last and is eliminated from Part 2."
+  - id: 4
+    title: "3rd Ligtask Challenge (Part 2)"
+    nomination: "3rd Nominations"
+    type: matchup
+    mechanics: "Two teams play a match-up. In each round, one member from each team faces off. They compete for 8 balls in the playing area and must shoot them into their own basketball ring by bouncing the ball on the floor. A scored ball must be placed in the team container before shooting the next. Players may not block or intercept a ball while the opponent is attempting a shot. If a shot misses, the opponent may retrieve it and shoot at their own ring. The match-up ends when all 8 balls are in the containers. The team with the higher total after 4 rounds wins."
+    matchups:
+      - team_a: "Team Vines"
+        team_b: "Team Banana"
+        score_a: 17
+        score_b: 15
+        winner: "Team Vines"
+        rounds:
+          - { a: Eugene, a_score: 5, b: Anthony, b_score: 5 }
+          - { a: Lexi, a_score: 2, b: Mikee, b_score: 6 }
+          - { a: Victoria, a_score: 6, b: Yza, b_score: 2 }
+          - { a: Lorelaine, a_score: 4, b: Jeo, b_score: 4 }
+      - team_a: "Team Ubebe"
+        team_b: "Team Orange Warriors"
+        score_a: 18
+        score_b: 15
+        winner: "Team Ubebe"
+        rounds:
+          - { a: Daniela, a_score: 2, b: Primo, b_score: 6 }
+          - { a: Nathan, a_score: 6, b: Winwyn, b_score: 2 }
+          - { a: Lans, a_score: 3, b: Allen, b_score: 5 }
+          - { a: Ronnie, a_score: 3, b: Shea, b_score: 5 }
+    advanced:
+      - Team Vines
+      - Team Ubebe
+    eliminated:
+      - Team Banana
+      - Team Orange Warriors
 
 sponsored_tasks:
   - id: 1
