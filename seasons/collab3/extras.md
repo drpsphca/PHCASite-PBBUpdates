@@ -38,7 +38,6 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
       </article>
     {% endfor %}
   </div>
-  {% endif %}
   {% else %}
     <h4>Kapuso</h4>
     <div class="tally-grid">
