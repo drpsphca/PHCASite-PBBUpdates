@@ -91,11 +91,11 @@ sponsored_tasks:
   - id: 3
     sponsor: "555 Tuna"
     title: "555 Tuna Rekta Sa Jingle Challenge"
-    mechanics: "Housemates, divided into two groups, will create a jingle for 555 Tuna."
+    mechanics: "Housemates, divided into two groups, will create a jingle for 555 Tuna. The winner will be determined by Shuvee Etrata, the guest judge for this task."
     teams:
       - { name: "Singko Sa Tuna" }
       - { name: "Tuna Fight" }
-    result: "Singko Sa Tuna wins the challenge upon determination by house guest Shuvee Etrata."
+    result: "Singko Sa Tuna wins the challenge."
     date: "2026-12-04"
   - id: 4
     sponsor: "Domino's Pizza"
