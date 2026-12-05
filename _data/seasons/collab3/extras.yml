@@ -43,6 +43,29 @@ ligtasks:
         - { name: Nathan, score: 290 }
         - { name: Cianne, score: 205 }
         - { name: Gehlee, score: 160 }
+  - id: 3
+    title: "3rd Ligtask Challenge (Part 1)"
+    nomination: "3rd Nominations"
+    type: group
+    mechanics: "Each group must transfer 30 balls from the loading area to the unloading area. A glass is balanced on the forehead with one ball inside. From standing up until the unloading area, the glass or ball cannot be held by hand. Teammates may help shoot the ball into the container at the unloading area. If the glass or ball falls, they must restart."
+    groups:
+      - name: "Team Banana"
+        members: ["Yza", "Eugene", "Mikee", "Lorelaine"]
+        place: 4
+      - name: "Team OOOOO...Range Warriors"
+        members: ["Daniela", "Victoria", "Lans", "Nathan"]
+        place: 2
+      - name: "Team Pink Pour"
+        members: ["Bela", "Gehlee", "Raheel", "Race"]
+        place: 5
+        eliminated: true
+      - name: "Team Vines"
+        members: ["Victoria", "Jeo", "Anthony", "Lexi"]
+        place: 1
+      - name: "Team Ubebe"
+        members: ["Shea", "Primo", "Allen", "Winwyn"]
+        place: 3
+    result: "Team Vines finished 1st. Team Pink Pour finished last and is eliminated from Part 2."
 
 sponsored_tasks:
   - id: 1
@@ -56,7 +79,6 @@ sponsored_tasks:
       - { name: "Fresh Pair BeMo", members: ["Bela", "Primo"] }
     result: "Twins won with 1 min. 48 secs."
     date: "2026-11-25"
-
   - id: 2
     sponsor: "Energen"
     title: "Fill the Energen Cup Challenge"
@@ -66,6 +88,15 @@ sponsored_tasks:
       - { name: "Team Chocolate", members: ["Primo", "Gehlee", "Anthony", "Bela"] }
     result: "Team Chocolate won with 2 mins. 9 secs."
     date: "2026-12-02"
+  - id: 3
+    sponsor: "555 Tuna"
+    title: "555 Tuna Rekta Sa Jingle Challenge"
+    mechanics: "Housemates, divided into two groups, will create a jingle for 555 Tuna."
+    teams:
+      - { name: "Singko Sa Tuna" }
+      - { name: "Tuna Fight" }
+    result: "Singko Sa Tuna wins the challenge upon determination by house guest Shuvee Etrata."
+    date: "2026-12-04"
 
 maya:
   - date: "2026-11-22"
