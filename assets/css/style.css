@@ -349,6 +349,16 @@ html[data-theme="dark"] .badge-to_next_round {
   color: #7dce82;
   border-color: #2c6a38;
 }
+html[data-theme="light"] .badge-tied {
+  background: #d6ecff;
+  color: #0b5cab;
+  border-color: #8ec4f0;
+}
+html[data-theme="dark"] .badge-tied {
+  background: #0b2233;
+  color: #7eb6e8;
+  border-color: #1e4a6e;
+}
 .maya-card {
   border: 1px solid #ddd;
   border-radius: 12px;

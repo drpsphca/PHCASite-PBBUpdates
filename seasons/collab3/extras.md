@@ -57,15 +57,29 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
         {% else %}
           {% assign a_class = "tally-safe" %}
           {% assign b_class = "tally-safe" %}
-          {% assign a_status = "safe" %}
-          {% assign b_status = "safe" %}
+          {% assign a_status = "tied" %}
+          {% assign b_status = "tied" %}
         {% endif %}
+        {% assign hm_a = site.data.seasons.collab3.housemates | where: "display_name", r.a | first %}
+        {% assign hm_b = site.data.seasons.collab3.housemates | where: "display_name", r.b | first %}
         <article class="tally-card {{ a_class }}">
+          <p class="tally-label">Round {{ forloop.index }}</p>
+          {% if hm_a %}
+            {% include housemate-photo.html id=hm_a.id alt=hm_a.display_name season="collab3" %}
+          {% else %}
+            <img class="hm-photo" src="{{ '/assets/img/misc/misc_hm.png' | relative_url }}" alt="{{ r.a }}">
+          {% endif %}
           <h3>{{ r.a }}</h3>
           <p class="tally-label">{{ r.a_score }}</p>
           {% include status-badge.html status=a_status %}
         </article>
         <article class="tally-card {{ b_class }}">
+          <p class="tally-label">Round {{ forloop.index }}</p>
+          {% if hm_b %}
+            {% include housemate-photo.html id=hm_b.id alt=hm_b.display_name season="collab3" %}
+          {% else %}
+            <img class="hm-photo" src="{{ '/assets/img/misc/misc_hm.png' | relative_url }}" alt="{{ r.b }}">
+          {% endif %}
           <h3>{{ r.b }}</h3>
           <p class="tally-label">{{ r.b_score }}</p>
           {% include status-badge.html status=b_status %}
