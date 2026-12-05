@@ -7,21 +7,21 @@ ligtasks:
       kapuso:
         - { name: Raheel, time: "31 secs", result: winner }
         - { name: Anthony, time: "1 min 40 secs", result: completed }
-        - { name: Bela, time: null, result: failed }
-        - { name: Ethan, time: null, result: failed }
-        - { name: Lans, time: null, result: failed }
-        - { name: Nicole, time: null, result: failed }
-        - { name: Mikee, time: null, result: failed }
-        - { name: Winwyn, time: null, result: failed }
+        - { name: Bela, time: "DNF", result: failed }
+        - { name: Ethan, time: "DNF", result: failed }
+        - { name: Lans, time: "DNF", result: failed }
+        - { name: Nicole, time: "DNF", result: failed }
+        - { name: Mikee, time: "DNF", result: failed }
+        - { name: Winwyn, time: "DNF", result: failed }
       kapamilya:
         - { name: Shea, time: "1 min 25 secs", result: winner }
         - { name: Jeo, time: "1 min 49 secs", result: completed }
         - { name: Cianne, time: "13 mins 18 secs", result: completed }
-        - { name: Gehlee, time: null, result: failed }
-        - { name: Nathan, time: null, result: failed }
-        - { name: Primo, time: null, result: failed }
-        - { name: Calix, time: null, result: failed }
-        - { name: Robbie, time: null, result: failed }
+        - { name: Gehlee, time: "DNF", result: failed }
+        - { name: Nathan, time: "DNF", result: failed }
+        - { name: Primo, time: "DNF", result: failed }
+        - { name: Calix, time: "DNF", result: failed }
+        - { name: Robbie, time: "DNF", result: failed }
 
   - id: 2
     title: "2nd Ligtask Challenge"
