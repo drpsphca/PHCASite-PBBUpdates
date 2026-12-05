@@ -97,6 +97,14 @@ sponsored_tasks:
       - { name: "Tuna Fight" }
     result: "Singko Sa Tuna wins the challenge upon determination by house guest Shuvee Etrata."
     date: "2026-12-04"
+  - id: 4
+    sponsor: "Domino's Pizza"
+    title: "Domino's Pizza TBD Challenge"
+    mechanics: "TBD"
+    teams:
+      - { name: "TBD" }
+    result: "Pending."
+    date: "2026-12-05"
 
 maya:
   - id: 1
