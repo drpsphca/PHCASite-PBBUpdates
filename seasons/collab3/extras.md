@@ -20,22 +20,25 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
   <p>{{ task.mechanics }}</p>
 
   {% if task.type == "group" %}
-    <div class="tally-grid">
-      {% for g in task.groups %}
-        <article class="tally-card {% if g.place == 1 %}tally-ligtask-winner{% elsif g.eliminated %}tally-ligtask-failed{% else %}tally-safe{% endif %}">
-          <h3>{{ g.name }}</h3>
-          <p class="tally-label">{{ g.place | ordinal }} place</p>
-          <p class="tally-label">{{ g.members | join: ", " }}</p>
-          {% if g.place == 1 %}
-            {% include status-badge.html status="winner" %}
-          {% elsif g.eliminated %}
-            {% include status-badge.html status="failed" %}
-          {% else %}
-            {% include status-badge.html status="safe" %}
-          {% endif %}
-        </article>
-      {% endfor %}
-    </div>
+  <div class="tally-grid">
+    {% for g in task.groups %}
+      {% assign is_last = false %}
+      {% if g.place == 5 or g.eliminated %}
+        {% assign is_last = true %}
+      {% endif %}
+      <article class="tally-card {% if is_last %}tally-ligtask-failed{% else %}tally-safe{% endif %}">
+        <h3>{{ g.name }}</h3>
+        <p class="tally-label">{{ g.place | ordinal }} place</p>
+        <p class="tally-label">{{ g.members | join: ", " }}</p>
+        {% if is_last %}
+          {% include status-badge.html status="eliminated" %}
+        {% else %}
+          {% include status-badge.html status="to_next_round" %}
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+  {% endif %}
   {% else %}
     <h4>Kapuso</h4>
     <div class="tally-grid">

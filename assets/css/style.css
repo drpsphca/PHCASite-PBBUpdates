@@ -329,6 +329,26 @@ h3 { margin: 0 0 6px; line-height: 1.2; }
 }
 .tally-card.tally-ligtask-winner { background: #1b8a3e !important; color: #fff; }
 .tally-card.tally-ligtask-failed { background: #c62828 !important; color: #fff; }
+html[data-theme="light"] .badge-eliminated {
+  background: #ffd6d6;
+  color: #b71c1c;
+  border-color: #f0a0a0;
+}
+html[data-theme="dark"] .badge-eliminated {
+  background: #2a1212;
+  color: #e15b5b;
+  border-color: #7a2b2b;
+}
+html[data-theme="light"] .badge-to_next_round {
+  background: #d9f5de;
+  color: #157a32;
+  border-color: #8ed39a;
+}
+html[data-theme="dark"] .badge-to_next_round {
+  background: #102318;
+  color: #7dce82;
+  border-color: #2c6a38;
+}
 
 .badge {
   display: inline-flex;
