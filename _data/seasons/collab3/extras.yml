@@ -99,11 +99,12 @@ sponsored_tasks:
     date: "2026-12-04"
   - id: 4
     sponsor: "Domino's Pizza"
-    title: "Domino's Pizza TBD Challenge"
-    mechanics: "TBD"
+    title: "Domino's Pizza Pasa-Picha Challenge"
+    mechanics: "Two rounds of 15 minutes each. The delivery team must deliver four Domino's Pizza flavors to the delivery zone without being tagged by the defense team. Teams switch roles after the first round. The team that delivers the most pizza boxes wins."
     teams:
-      - { name: "TBD" }
-    result: "Pending."
+      - { name: "Team Picha", members: ["Primo", "Winwyn", "Jeo"], boxes: 13, result: winner }
+      - { name: "Team Pasa", members: ["Bela", "Gehlee", "Allen"], boxes: 11 }
+    result: "Team Picha won with 13 boxes."
     date: "2026-12-05"
 
 maya:
