@@ -45,21 +45,30 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
     <div class="tally-grid">
       {% for r in m.rounds %}
         {% if r.a_score > r.b_score %}
-          {% assign winner = "a" %}
+          {% assign a_class = "tally-ligtask-winner" %}
+          {% assign b_class = "tally-ligtask-failed" %}
+          {% assign a_status = "winner" %}
+          {% assign b_status = "failed" %}
         {% elsif r.b_score > r.a_score %}
-          {% assign winner = "b" %}
+          {% assign a_class = "tally-ligtask-failed" %}
+          {% assign b_class = "tally-ligtask-winner" %}
+          {% assign a_status = "failed" %}
+          {% assign b_status = "winner" %}
         {% else %}
-          {% assign winner = "tie" %}
+          {% assign a_class = "tally-safe" %}
+          {% assign b_class = "tally-safe" %}
+          {% assign a_status = "safe" %}
+          {% assign b_status = "safe" %}
         {% endif %}
-        <article class="tally-card {% if winner == 'tie' %}tally-safe{% else %}tally-ligtask-winner{% endif %}">
+        <article class="tally-card {{ a_class }}">
           <h3>{{ r.a }}</h3>
           <p class="tally-label">{{ r.a_score }}</p>
-          {% if winner == "a" %}{% include status-badge.html status="winner" %}{% elsif winner == "tie" %}{% include status-badge.html status="safe" %}{% else %}{% include status-badge.html status="failed" %}{% endif %}
+          {% include status-badge.html status=a_status %}
         </article>
-        <article class="tally-card {% if winner == 'tie' %}tally-safe{% else %}tally-ligtask-failed{% endif %}">
+        <article class="tally-card {{ b_class }}">
           <h3>{{ r.b }}</h3>
           <p class="tally-label">{{ r.b_score }}</p>
-          {% if winner == "b" %}{% include status-badge.html status="winner" %}{% elsif winner == "tie" %}{% include status-badge.html status="safe" %}{% else %}{% include status-badge.html status="failed" %}{% endif %}
+          {% include status-badge.html status=b_status %}
         </article>
       {% endfor %}
     </div>
