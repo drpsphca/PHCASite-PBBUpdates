@@ -78,7 +78,7 @@ ligtasks:
         score_b: 15
         winner: "Team Vines"
         rounds:
-          - { a: Eugene, a_score: 5, b: Anthony, b_score: 5 }
+          - { a: Eugene, a_score: 5, b: Anthony, b_score: 3 }
           - { a: Lexi, a_score: 2, b: Mikee, b_score: 6 }
           - { a: Victoria, a_score: 6, b: Yza, b_score: 2 }
           - { a: Lorelaine, a_score: 4, b: Jeo, b_score: 4 }
