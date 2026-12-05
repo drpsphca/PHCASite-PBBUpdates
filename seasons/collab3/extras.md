@@ -22,45 +22,43 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
     <h4>Kapuso</h4>
     <div class="tally-grid">
       {% for r in task.results.kapuso %}
-        {% assign hm = site.data.seasons.collab3.housemates | where: "display_name", r.name | first %}
-        <article class="tally-card {% if r.result == 'winner' %}tally-nominated{% else %}tally-safe{% endif %}">
-          {% if hm %}
-            {% include housemate-photo.html id=hm.id alt=hm.display_name season="collab3" %}
-          {% else %}
-            <img class="hm-photo" src="{{ '/assets/img/misc/misc_hm.png' | relative_url }}" alt="{{ r.name }}">
-          {% endif %}
-          <h3>{{ r.name }}</h3>
-          <p class="tally-label">{% if r.time %}{{ r.time }}{% elsif r.score %}{{ r.score }}{% else %}—{% endif %}</p>
-          {% if r.result == "winner" %}
-            {% include status-badge.html status="winner" %}
-          {% elsif r.result == "failed" %}
-            {% include status-badge.html status="failed" %}
-          {% else %}
-            {% include status-badge.html status="safe" %}
-          {% endif %}
-        </article>
-      {% endfor %}
+  {% assign hm = site.data.seasons.collab3.housemates | where: "display_name", r.name | first %}
+  <article class="tally-card{% if r.result == 'winner' %} tally-ligtask-winner{% else %} tally-ligtask-failed{% endif %}">
+    {% if hm %}
+      {% include housemate-photo.html id=hm.id alt=hm.display_name season="collab3" %}
+    {% else %}
+      <img class="hm-photo" src="{{ '/assets/img/misc/misc_hm.png' | relative_url }}" alt="{{ r.name }}">
+    {% endif %}
+    <h3>{{ r.name }}</h3>
+    <p class="tally-label">{% if r.time %}{{ r.time }}{% elsif r.score %}{{ r.score }}{% else %}—{% endif %}</p>
+    {% if r.result == "winner" %}
+      {% include status-badge.html status="winner" %}
+    {% else %}
+      {% include status-badge.html status="failed" %}
+    {% endif %}
+  </article>
+{% endfor %}
     </div>
 
     <h4>Kapamilya</h4>
     <div class="tally-grid">
       {% for r in task.results.kapamilya %}
         {% assign hm = site.data.seasons.collab3.housemates | where: "display_name", r.name | first %}
-        <article class="tally-card {% if r.result == 'winner' %}tally-ligtask-winner{% else %}tally-ligtask-failed{% endif %}">
-            {% if hm %}
-                {% include housemate-photo.html id=hm.id alt=hm.display_name season="collab3" %}
-            {% else %}
-        <img class="hm-photo" src="{{ '/assets/img/misc/misc_hm.png' | relative_url }}" alt="{{ r.name }}">
-        {% endif %}
-        <h3>{{ r.name }}</h3>
-        <p class="tally-label">{% if r.time %}{{ r.time }}{% elsif r.score %}{{ r.score }}{% else %}—{% endif %}</p>
-        {% if r.result == "winner" %}
-        {% include status-badge.html status="winner" %}
-        {% else %}
-            {% include status-badge.html status="failed" %}
-            {% endif %}
-        </article>
-      {% endfor %}
+  <article class="tally-card{% if r.result == 'winner' %} tally-ligtask-winner{% else %} tally-ligtask-failed{% endif %}">
+    {% if hm %}
+      {% include housemate-photo.html id=hm.id alt=hm.display_name season="collab3" %}
+    {% else %}
+      <img class="hm-photo" src="{{ '/assets/img/misc/misc_hm.png' | relative_url }}" alt="{{ r.name }}">
+    {% endif %}
+    <h3>{{ r.name }}</h3>
+    <p class="tally-label">{% if r.time %}{{ r.time }}{% elsif r.score %}{{ r.score }}{% else %}—{% endif %}</p>
+    {% if r.result == "winner" %}
+      {% include status-badge.html status="winner" %}
+    {% else %}
+      {% include status-badge.html status="failed" %}
+    {% endif %}
+  </article>
+{% endfor %}
     </div>
   </article>
   {% endfor %}

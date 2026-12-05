@@ -327,6 +327,8 @@ h3 { margin: 0 0 6px; line-height: 1.2; }
   background: #c62828;
   color: #fff;
 }
+.tally-card.tally-ligtask-winner { background: #1b8a3e !important; color: #fff; }
+.tally-card.tally-ligtask-failed { background: #c62828 !important; color: #fff; }
 
 .badge {
   display: inline-flex;
