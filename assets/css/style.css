@@ -349,6 +349,45 @@ html[data-theme="dark"] .badge-to_next_round {
   color: #7dce82;
   border-color: #2c6a38;
 }
+.maya-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+.maya-date {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.maya-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.maya-box {
+  flex: 1 1 140px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+.maya-label {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.85;
+  margin-bottom: 2px;
+}
+.maya-savings { background: #000; color: #00F1A3; }
+.maya-interest { background: #00F1A3; color: #000; }
+.maya-added { background: #1b8a3e; color: #fff; }
+.maya-decision-save { background: #1b8a3e; color: #fff; }
+.maya-decision-spend { background: #c62828; color: #fff; }
+.maya-note {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+  .maya-row { flex-direction: column; }
+}
 
 .badge {
   display: inline-flex;

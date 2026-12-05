@@ -100,15 +100,37 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
 
 <section class="card block">
   <h2>Save with Maya</h2>
-  {% for entry in site.data.seasons.collab3.extras.maya %}
-  <article class="row">
-    <div>
-      <strong>{{ entry.date }}</strong>
-      <p>Total savings: ₱{{ entry.total_savings }}</p>
-      {% if entry.interest_earned %}<p>Interest earned: ₱{{ entry.interest_earned }}</p>{% endif %}
-      {% if entry.added %}<p>Added: ₱{{ entry.added }}</p>{% endif %}
-      <p>Decision: {{ entry.decision | capitalize }}</p>
+  {% assign maya_sorted = site.data.seasons.collab3.extras.maya | sort: "date" | reverse %}
+  {% for entry in maya_sorted %}
+  <article class="maya-card">
+    <div class="maya-date">{{ entry.date }}</div>
+    <div class="maya-row">
+      <div class="maya-box maya-savings">
+        <span class="maya-label">Current savings</span>
+        <strong>₱{{ entry.total_savings }}</strong>
+      </div>
+      {% if entry.interest_earned %}
+      <div class="maya-box maya-interest">
+        <span class="maya-label">Interest earned</span>
+        <strong>₱{{ entry.interest_earned }}</strong>
+      </div>
+      {% endif %}
+      {% if entry.added %}
+      <div class="maya-box maya-added">
+        <span class="maya-label">Funds added</span>
+        <strong>₱{{ entry.added }}</strong>
+      </div>
+      {% endif %}
+      <div class="maya-box maya-decision maya-decision-{{ entry.decision }}">
+        <span class="maya-label">Decision</span>
+        <strong>{{ entry.decision | capitalize }}</strong>
+      </div>
     </div>
+    {% if entry.decision == "spend" and entry.note %}
+    <p class="maya-note">Spent on: {{ entry.note }}</p>
+    {% elsif entry.note %}
+    <p class="maya-note">{{ entry.note }}</p>
+    {% endif %}
   </article>
   {% endfor %}
 </section>
