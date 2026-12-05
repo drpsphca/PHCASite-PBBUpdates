@@ -38,6 +38,22 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
       </article>
     {% endfor %}
   </div>
+  {% elsif task.type == "matchup" %}
+  {% for m in task.matchups %}
+  <article class="nom-board">
+    <h4>{{ m.team_a }} {{ m.score_a }} – {{ m.score_b }} {{ m.team_b }}</h4>
+    <div class="tally-grid">
+      {% for r in m.rounds %}
+      <article class="tally-card">
+        <h3>{{ r.a }} vs {{ r.b }}</h3>
+        <p class="tally-label">{{ r.a_score }} – {{ r.b_score }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </article>
+  {% endfor %}
+  <p><strong>Advanced:</strong> {{ task.advanced | join: ", " }}</p>
+  <p><strong>Eliminated:</strong> {{ task.eliminated | join: ", " }}</p>
   {% else %}
     <h4>Kapuso</h4>
     <div class="tally-grid">
