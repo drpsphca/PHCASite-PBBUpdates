@@ -19,26 +19,41 @@ description: View all other happenings of Pinoy Big Brother Collab 3.0 here.
   <p class="mono">{{ task.nomination }}</p>
   <p>{{ task.mechanics }}</p>
 
-  {% if task.type == "group" %}
+{% if task.type == "group" %}
+  {% assign is_final = false %}
+  {% if task.id == "3c" or task.final %}
+    {% assign is_final = true %}
+  {% endif %}
   <div class="tally-grid">
     {% for g in task.groups %}
-      {% assign is_last = false %}
-      {% if g.place == 5 or g.eliminated %}
-        {% assign is_last = true %}
-      {% endif %}
-      <article class="tally-card {% if is_last %}tally-ligtask-failed{% else %}tally-safe{% endif %}">
-        <h3>{{ g.name }}</h3>
-        <p class="tally-label">{{ g.place | ordinal }} place</p>
-        <p class="tally-label">{{ g.members | join: ", " }}</p>
-        {% if is_last %}
-          {% include status-badge.html status="eliminated" %}
+      {% if is_final %}
+        {% if g.result == "saved" or g.place == 1 %}
+          {% assign card_class = "tally-ligtask-winner" %}
+          {% assign status = "winner" %}
         {% else %}
-          {% include status-badge.html status="to_next_round" %}
+          {% assign card_class = "tally-ligtask-failed" %}
+          {% assign status = "eliminated" %}
         {% endif %}
+      {% else %}
+        {% if g.place == 5 or g.eliminated %}
+          {% assign card_class = "tally-ligtask-failed" %}
+          {% assign status = "eliminated" %}
+        {% else %}
+          {% assign card_class = "tally-safe" %}
+          {% assign status = "to_next_round" %}
+        {% endif %}
+      {% endif %}
+      <article class="tally-card {{ card_class }}">
+        <h3>{{ g.name }}</h3>
+        {% unless is_final %}
+          <p class="tally-label">{{ g.place | ordinal }} place</p>
+        {% endunless %}
+        <p class="tally-label">{{ g.members | join: ", " }}</p>
+        {% include status-badge.html status=status %}
       </article>
     {% endfor %}
   </div>
-  {% elsif task.type == "matchup" %}
+{% elsif task.type == "matchup" %}
   {% for m in task.matchups %}
   <article class="nom-board">
     <h4>{{ m.team_a }} {{ m.score_a }} – {{ m.score_b }} {{ m.team_b }}</h4>

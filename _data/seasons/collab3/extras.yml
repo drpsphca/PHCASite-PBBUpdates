@@ -112,6 +112,7 @@ ligtasks:
     title: "3rd Ligtask Challenge (Part 3)"
     nomination: "3rd Nominations"
     type: group
+    final: true
     mechanics: "Members take turns rolling a large ball on a platform. Where the ball stops, the team receives a small ball with a matching letter. If the ball stops in a section already collected, no letter is added. A shot that passes the red line does not count. The first team to complete the word IMMUNITY is saved from nomination."
     groups:
       - name: "Team Orange Warriors"
