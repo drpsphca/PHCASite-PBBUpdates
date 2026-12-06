@@ -51,23 +51,23 @@
   note: | 
     Ligtask Challenges are done by group and in three different rounds (see Extras section for details, mechanics, and results.)
   entries:
-    - { id: yza-uy, label: 0 points, state: pending }
-    - { id: eugene-reggio, label: 0 points, state: pending }
-    - { id: mikee-quintos, label: 0 points, state: pending }
-    - { id: lorelaine-sanosa, label: 0 points, state: pending }
-    - { id: daniela-stranner, label: 0 points, state: pending }
-    - { id: ronnie-pasamba, label: 0 points, state: pending }
-    - { id: lans-nagal, label: 0 points, state: pending }
-    - { id: nathan-garcia, label: 0 points, state: pending }
-    - { id: bela-arcal, label: 0 points, state: pending }
-    - { id: gehlee-dangca, label: 0 points, state: pending }
-    - { id: raheel-bhyria, label: 0 points, state: pending }
-    - { id: race-matias, label: 0 points, state: pending }
-    - { id: victoria-vargas, label: 0 points, state: pending }
-    - { id: jeo-ong, label: 0 points, state: pending }
-    - { id: anthony-constantino, label: 0 points, state: pending }
-    - { id: lexi-gonzales, label: 0 points, state: pending }
-    - { id: shea-valerio, label: 0 points, state: pending }
-    - { id: primo-alterado, label: 0 points, state: pending }
-    - { id: allen-ansay, label: 0 points, state: pending }
-    - { id: winwyn-marquez, label: 0 points, state: pending }
+    - { id: lorelaine-sanosa, label: 9 points, state: nominated }
+    - { id: race-matias, label: 9 points, state: nominated }
+    - { id: shea-valerio, label: 6 points, state: nominated }
+    - { id: mikee-quintos, label: 17 points, state: nominated }
+    - { id: bela-arcal, label: 3 points, state: nominated }
+    - { id: raheel-bhyria, label: 3 points, state: nominated }
+    - { id: jeo-ong, label: 4 points, state: not_nominated }
+    - { id: eugene-reggio, label: 2 points, state: not_nominated }
+    - { id: primo-alterado, label: 2 points, state: not_nominated }
+    - { id: victoria-vargas, label: 2 points, state: not_nominated }
+    - { id: gehlee-dangca, label: 0 points, state: not_nominated }
+    - { id: lexi-gonzales, label: 2 points, state: not_nominated }
+    - { id: yza-uy, label: 1 points, state: not_nominated }
+    - { id: allen-ansay, label: 0 points, state: not_nominated }
+    - { id: anthony-constantino, label: 0 points, state: not_nominated }
+    - { id: winwyn-marquez, label: 0 points, state: not_nominated }
+    - { id: daniela-stranner, label: Ligtask Winner, state: ineligible }
+    - { id: ronnie-pasamba, label: Ligtask Winner, state: ineligible }
+    - { id: lans-nagal, label: Ligtask Winner, state: ineligible }
+    - { id: nathan-garcia, label: Ligtask Winner, state: ineligible }
