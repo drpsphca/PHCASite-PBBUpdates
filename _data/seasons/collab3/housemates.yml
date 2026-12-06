@@ -8,9 +8,9 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 5
+  nomination_points: 8
 
 - id: anthony-constantino
   name: Anthony Constantino
@@ -39,7 +39,7 @@
   status: safe
   status: safe
   place: 0
-  nomination_points: 23
+  nomination_points: 25
 
 - id: shea-valerio
   name: Shea Valerio
@@ -51,9 +51,9 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 2
+  nomination_points: 8
 
 - id: raheel-bhyria
   name: Raheel Bhyria
@@ -65,9 +65,9 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: safe
+  status: nominaed
   place: 0
-  nomination_points: 8
+  nomination_points: 11
 
 - id: mikee-quintos
   name: Mikee Quintos
@@ -79,9 +79,9 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 3
+  nomination_points: 20
 
 - id: jeo-ong
   name: Jeo Ong
@@ -95,7 +95,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 0
+  nomination_points: 4
 
 - id: gehlee-dangca
   name: Gehlee Dangca
@@ -205,9 +205,9 @@
   pair_id: null
   day_entered: 23
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 0
+  nomination_points: 9
 
 - id: eugene-reggio
   name: Eugene Reggio
@@ -221,7 +221,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 0
+  nomination_points: 2
 
 - id: victoria-vargas
   name: Victoria Vargas
@@ -235,7 +235,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 0
+  nomination_points: 2
 
 - id: race-matias
   name: Race Matias
@@ -247,9 +247,9 @@
   pair_id: null
   day_entered: 30
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 0
+  nomination_points: 9
 
 - id: lexi-gonzales
   name: Lexi Gonzales
@@ -263,7 +263,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 0
+  nomination_points: 2
 
 - id: yza-uy
   name: Yza Uy
@@ -277,7 +277,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 0
+  nomination_points: 1
 
 - id: robbie-jaworski
   name: Robbie Jaworski

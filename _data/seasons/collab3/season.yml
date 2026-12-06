@@ -4,8 +4,8 @@ short_title: "PBB Collab 3.0"
 premiere: "2026-10-24"
 # finale: "null"
 days: 44
-status: live          # live | eviction_open | ended
-voting_open: false
+status: eviction_open          # live | eviction_open | ended
+voting_open: true
 current_week: 7
 current_day: 44
 updated_at: "2026-12-06T00:15:00+08:00"
