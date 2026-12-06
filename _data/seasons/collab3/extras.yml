@@ -92,12 +92,40 @@ ligtasks:
           - { a: Nathan, a_score: 6, b: Winwyn, b_score: 2 }
           - { a: Lans, a_score: 3, b: Allen, b_score: 5 }
           - { a: Ronnie, a_score: 3, b: Shea, b_score: 5 }
+      - team_a: "Team Banana"
+        team_b: "Team Orange Warriors"
+        score_a: 11
+        score_b: 17
+        winner: "Team Orange Warriors"
+        rounds:
+          - { a: Yza, a_score: 2, b: Ronnie, b_score: 6 }
+          - { a: Mikee, a_score: 2, b: Lans, b_score: 6 }
+          - { a: Lorelaine, a_score: 4, b: Nathan, b_score: 4 }
+          - { a: Eugene, a_score: 3, b: Daniela, b_score: 1 }
     advanced:
       - Team Vines
       - Team Ubebe
+      - Team Orange Warriors
     eliminated:
       - Team Banana
-      - Team Orange Warriors
+  - id: 5
+    title: "3rd Ligtask Challenge (Part 3)"
+    nomination: "3rd Nominations"
+    type: group
+    mechanics: "TBD."
+    groups:
+      - name: "Team Orange Warriors"
+        members: ["Daniela", "Ronnie", "Lans", "Nathan"]
+        place: 1st
+      - name: "Team Vines"
+        members: ["Victoria", "Jeo", "Anthony", "Lexi"]
+        place: null
+        eliminated: true
+      - name: "Team Ubebe"
+        members: ["Shea", "Primo", "Allen", "Winwyn"]
+        place: null
+        eliminated: true
+    result: "Team Orange Warriors wins the Ligtask, assuring safety from the 3rd Nomination round."
 
 sponsored_tasks:
   - id: 1
