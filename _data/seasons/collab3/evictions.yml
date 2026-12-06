@@ -28,3 +28,18 @@
     - { id: cianne-dominguez, label: "Cianne", percent: 3.98, result: evicted }
     - { id: nicole-fortuna, label: "Nicole", percent: 23.92, result: evicted }
   evicted: [cianne-dominguez, nicole-fortuna]
+- week: 7
+  day: 44
+  date: "2026-12-06"
+  vote_type: save
+  desk_state: started         # started | partial | eviction_night | closed_tally | closed_revealed
+  results_as_of: "2026-12-06T18:15:00+08:00"
+  note: One Kapuso and One Kapamilya will be evicted from the Big Brother house.
+  nominated:
+    - { id: kapuso-a, label: "Kapuso A", percent: 0.00, result: pending }
+    - { id: kapuso-b, label: "Kapuso B", percent: 0.00, result: pending }
+    - { id: kapuso-c, label: "Kapuso C", percent: 0.00, result: pending }
+    - { id: kapamilya-a, label: "Kapamilya A", percent: 0.00, result: pending }
+    - { id: kapamilya-b, label: "Kapamilya B", percent: 0.00, result: pending }
+    - { id: kapamilya-c, label: "Kapamilya C", percent: 0.00, result: pending }
+  evicted: []
