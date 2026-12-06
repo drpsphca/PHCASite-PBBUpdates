@@ -84,8 +84,8 @@ ligtasks:
           - { a: Lorelaine, a_score: 4, b: Jeo, b_score: 4 }
       - team_a: "Team Ubebe"
         team_b: "Team Orange Warriors"
-        score_a: 11
-        score_b: 13
+        score_a: 13
+        score_b: 11
         winner: "Team Ubebe"
         rounds:
           - { a: Daniela, a_score: 2, b: Primo, b_score: 6 }
