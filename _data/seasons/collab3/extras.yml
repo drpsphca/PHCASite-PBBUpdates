@@ -183,3 +183,11 @@ maya:
     interest_earned: "230.36"
     added: "50,000.00"
     decision: save
+
+  - id: 3
+    date: "2026-12-07"
+    total_savings: "200,625.95"
+    interest_earned: "625.95"
+    added: "50,000.00"
+    decision: spend
+    note: "Spent PHP 5,000.00 for Unlimited Dirty Ice Cream for one hour."
