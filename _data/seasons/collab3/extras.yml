@@ -168,6 +168,15 @@ sponsored_tasks:
       - { name: "Team Pasa", members: ["Bela", "Gehlee", "Allen"], boxes: 11 }
     result: "Team Picha won with 13 boxes."
     date: "2026-12-05"
+  - id: 5
+    sponsor: "IKEA"
+    title: "IKEA One Piece at a Time Challenge"
+    mechanics: "Housemates will arrange all items in the correct location One Piece at a Time inside the IKEA's BRIMNES wardrobe using various IKEA products. The group with the highest percentage of accuracy (50%), neatness (30%), speed (20%) will win this task."
+    teams:
+      - { name: "Team Blue", members: ["Nathan", "Bela", "Anthony"], }
+      - { name: "Team Yellow", members: ["Gehlee", "Jeo", "Winwyn"], result: winner }
+    result: "Team Yellow won with a score of 94%."
+    date: "2026-12-08"
 
 maya:
   - id: 1
