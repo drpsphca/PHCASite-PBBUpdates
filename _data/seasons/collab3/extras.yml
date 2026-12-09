@@ -177,6 +177,11 @@ sponsored_tasks:
       - { name: "Team Yellow", members: ["Gehlee", "Jeo", "Winwyn"], result: winner }
     result: "Team Yellow won with a score of 94%."
     date: "2026-12-08"
+  - id: 6
+    sponsor: "AquaFlask"
+    title: "AquaFlask Perfect Pair"
+    mechanics: "Each pair will have their own dance challenge performing within the dance floor while placing their AquaFlask Aquasip Tumblers within the Perfect Pair Podium. If it lights up, the dance move will start."
+    date: "2026-12-09"
 
 maya:
   - id: 1
