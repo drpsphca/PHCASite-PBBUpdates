@@ -41,20 +41,6 @@
   place: 0
   nomination_points: 25
 
-- id: shea-valerio
-  name: Shea Valerio
-  display_name: Shea
-  moniker: Ang Miss Ma-Beauting Anak ng Rizal
-  age_on_entry: 19
-  hometown: Rizal
-  type: Kapamilya
-  pair_id: null
-  day_entered: 1
-  day_exited: null
-  status: nominated
-  place: 0
-  nomination_points: 8
-
 - id: raheel-bhyria
   name: Raheel Bhyria
   display_name: Raheel
@@ -293,6 +279,20 @@
   place: 0
   nomination_points: 0
 
+- id: shea-valerio
+  name: Shea Valerio
+  display_name: Shea
+  moniker: Ang Miss Ma-Beauting Anak ng Rizal
+  age_on_entry: 19
+  hometown: Rizal
+  type: Kapamilya
+  pair_id: null
+  day_entered: 1
+  day_exited: null
+  status: evicted
+  place: 5
+  nomination_points: 8
+
 - id: nicole-fortuna
   name: Nicole Fortuna
   display_name: Nicole
@@ -304,7 +304,7 @@
   day_entered: 1
   day_exited: 29
   status: evicted
-  place: 8
+  place: 4
   nomination_points: 5
 
 - id: cianne-dominguez
@@ -318,7 +318,7 @@
   day_entered: 1
   day_exited: 29
   status: evicted
-  place: 8
+  place: 3
   nomination_points: 2
 
 - id: ethan-benares
@@ -332,7 +332,7 @@
   day_entered: 1
   day_exited: 22
   status: evicted
-  place: 9
+  place: 2
   nomination_points: 12
 
 - id: calix-esguerra
@@ -346,5 +346,5 @@
   day_entered: 1
   day_exited: 22
   status: evicted
-  place: 9
+  place: 1
   nomination_points: 15
