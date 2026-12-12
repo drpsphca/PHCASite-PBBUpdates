@@ -33,7 +33,7 @@
   date: "2026-12-12"
   vote_type: save
   desk_state: closed_revealed         # started | partial | eviction_night | closed_tally | closed_revealed
-  results_as_of: "2026-12-12T17:00:00+08:00"
+  results_as_of: "2026-12-12T18:45:00+08:00"
   note: One Kapuso and One Kapamilya will be evicted from the Big Brother house.
   nominated:
     - { id: lorelaine-sanosa, label: "Lorelaine", percent: 38.48, result: saved }
