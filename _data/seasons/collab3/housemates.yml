@@ -37,23 +37,8 @@
   day_entered: 1
   day_exited: null
   status: safe
-  status: safe
   place: 0
   nomination_points: 25
-
-- id: raheel-bhyria
-  name: Raheel Bhyria
-  display_name: Raheel
-  moniker: Ang Brusko Boksingero ng Las Piñas
-  age_on_entry: 24
-  hometown: Las Piñas
-  type: Kapuso
-  pair_id: null
-  day_entered: 1
-  day_exited: null
-  status: nominated
-  place: 0
-  nomination_points: 11
 
 - id: mikee-quintos
   name: Mikee Quintos
@@ -278,6 +263,20 @@
   status: evicted
   place: 0
   nomination_points: 0
+
+- id: raheel-bhyria
+  name: Raheel Bhyria
+  display_name: Raheel
+  moniker: Ang Brusko Boksingero ng Las Piñas
+  age_on_entry: 24
+  hometown: Las Piñas
+  type: Kapuso
+  pair_id: null
+  day_entered: 1
+  day_exited: null
+  status: evicted
+  place: 6
+  nomination_points: 11
 
 - id: shea-valerio
   name: Shea Valerio
