@@ -29,8 +29,8 @@
     - { id: nicole-fortuna, label: "Nicole", percent: 23.92, result: evicted }
   evicted: [cianne-dominguez, nicole-fortuna]
 - week: 7
-  day: 44
-  date: "2026-12-06"
+  day: 50
+  date: "2026-12-12"
   vote_type: save
   desk_state: partial         # started | partial | eviction_night | closed_tally | closed_revealed
   results_as_of: "2026-12-12T17:00:00+08:00"
