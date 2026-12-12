@@ -8,7 +8,7 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 8
 
@@ -50,7 +50,7 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 20
 
@@ -176,7 +176,7 @@
   pair_id: null
   day_entered: 23
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 9
 
@@ -218,7 +218,7 @@
   pair_id: null
   day_entered: 30
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 9
 
@@ -273,7 +273,7 @@
   type: Kapuso
   pair_id: null
   day_entered: 1
-  day_exited: null
+  day_exited: 50
   status: evicted
   place: 6
   nomination_points: 11
@@ -287,7 +287,7 @@
   type: Kapamilya
   pair_id: null
   day_entered: 1
-  day_exited: null
+  day_exited: 50
   status: evicted
   place: 5
   nomination_points: 8
