@@ -36,10 +36,10 @@
   results_as_of: "2026-12-12T17:00:00+08:00"
   note: One Kapuso and One Kapamilya will be evicted from the Big Brother house.
   nominated:
-    - { id: kapuso-a, label: "Kapuso A", percent: 34.15, result: pending }
-    - { id: kapuso-b, label: "Kapuso B", percent: 27.57, result: pending }
-    - { id: kapuso-c, label: "Kapuso C", percent: 38.28, result: pending }
-    - { id: kapamilya-a, label: "Kapamilya A", percent: 46.93, result: pending }
-    - { id: kapamilya-b, label: "Kapamilya B", percent: 9.82, result: pending }
-    - { id: kapamilya-c, label: "Kapamilya C", percent: 43.24, result: pending }
+    - { id: lorelaine-sanosa, label: "Lorelaine", percent: 38.48, result: saved }
+    - { id: race-matias, label: "Race", percent: 36.95, result: saved }
+    - { id: shea-valerio, label: "Shea", percent: 24.57, result: evicted }
+    - { id: bela-arcal, label: "Bela", percent: 37.22, result: saved }
+    - { id: mikee-quintos, label: "Mikee", percent: 35.40, result: saved }
+    - { id: raheel-bhyria, label: "Raheel", percent: 27.38, result: evicted }
   evicted: []
