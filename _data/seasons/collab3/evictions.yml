@@ -38,8 +38,8 @@
   nominated:
     - { id: lorelaine-sanosa, label: "Lorelaine", percent: 38.48, result: saved }
     - { id: race-matias, label: "Race", percent: 36.95, result: saved }
-    - { id: shea-valerio, label: "Shea", percent: 24.57, result: evicted }
     - { id: bela-arcal, label: "Bela", percent: 37.22, result: saved }
     - { id: mikee-quintos, label: "Mikee", percent: 35.40, result: saved }
+    - { id: shea-valerio, label: "Shea", percent: 24.57, result: evicted }
     - { id: raheel-bhyria, label: "Raheel", percent: 27.38, result: evicted }
-  evicted: []
+  evicted: [shea-valerio, raheel-bhyria]
