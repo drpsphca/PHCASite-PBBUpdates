@@ -205,3 +205,11 @@ maya:
     added: "50,000.00"
     decision: spend
     note: "Spent PHP 5,000.00 for Unlimited Dirty Ice Cream for one hour."
+
+  - id: 4
+    date: "2026-12-13"
+    total_savings: "196,012.16"
+    interest_earned: "386.21"
+    added: "0.00"
+    decision: spend
+    note: "Spent PHP 5,000.00 for Christmas Cards. No funds were added due to 7th Weekly Task failure."
