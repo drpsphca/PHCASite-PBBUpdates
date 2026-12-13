@@ -8,9 +8,9 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 8
+  nomination_points: 12
 
 - id: anthony-constantino
   name: Anthony Constantino
@@ -24,7 +24,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 3
+  nomination_points: 4
 
 - id: primo-alterado
   name: Primo Alterado
@@ -36,7 +36,7 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
   nomination_points: 25
 
@@ -148,9 +148,9 @@
   pair_id: null
   day_entered: 23
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 0
+  nomination_points: 13
 
 - id: daniela-stranner
   name: Daniela Stranner
@@ -162,9 +162,9 @@
   pair_id: null
   day_entered: 23
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 0
+  nomination_points: 18
 
 - id: lorelaine-sanosa
   name: Lorelaine Sañosa
@@ -178,7 +178,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 9
+  nomination_points: 14
 
 - id: eugene-reggio
   name: Eugene Reggio
@@ -192,7 +192,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 2
+  nomination_points: 4
 
 - id: victoria-vargas
   name: Victoria Vargas
@@ -218,9 +218,9 @@
   pair_id: null
   day_entered: 30
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 9
+  nomination_points: 14
 
 - id: lexi-gonzales
   name: Lexi Gonzales
@@ -232,9 +232,9 @@
   pair_id: null
   day_entered: 30
   day_exited: null
-  status: safe
+  status: nominated
   place: 0
-  nomination_points: 2
+  nomination_points: 7
 
 - id: yza-uy
   name: Yza Uy
@@ -248,7 +248,7 @@
   day_exited: null
   status: safe
   place: 0
-  nomination_points: 1
+  nomination_points: 2
 
 - id: robbie-jaworski
   name: Robbie Jaworski
