@@ -43,6 +43,7 @@ ligtasks:
         - { name: Nathan, score: 290 }
         - { name: Cianne, score: 205 }
         - { name: Gehlee, score: 160 }
+
   - id: 3
     title: "3rd Ligtask Challenge (Part 1)"
     nomination: "3rd Nominations"
@@ -66,6 +67,7 @@ ligtasks:
         members: ["Shea", "Primo", "Allen", "Winwyn"]
         place: 3rd
     result: "Team Vines finished 1st. Team Pink Pour finished last and is eliminated from Part 2."
+
   - id: 4
     title: "3rd Ligtask Challenge (Part 2)"
     nomination: "3rd Nominations"
@@ -108,6 +110,7 @@ ligtasks:
       - Team Orange Warriors
     eliminated:
       - Team Banana
+
   - id: 5
     title: "3rd Ligtask Challenge (Part 3)"
     nomination: "3rd Nominations"
@@ -128,6 +131,33 @@ ligtasks:
         place: null
         eliminated: true
     result: "Team Orange Warriors wins the Ligtask, assuring safety from the 3rd Nomination round."
+
+  - id: 6
+    title: "4th Ligtask Challenge"
+    nomination: "4th Nominations"
+    mechanics: "There are three stations with different levels of difficulty and point values: Easy station: 6-inch rod, 1 point; Average station: 9-inch rod, 3 points; Hard station: 12-inch rod, 5 points. At each station there is a ball resting on two nuts. Housemates must lift the ball and place it on top of the rod so that it does not fall. They then slide the two nuts down to the end of the rod while keeping the ball balanced. Each housemate has five minutes to earn as many points as they can from the different stations."
+    results:
+      kapuso:
+        - { name: Lans, score: 3, result: winner }
+        - { name: Lexi, score: 2 }
+        - { name: Winwyn, score: 1 }
+        - { name: Allen, score: 0 }
+        - { name: Anthony, score: 0 }
+        - { name: Bela, score: 0 }
+        - { name: Mikee, score: 0 }
+        - { name: Ronnie, score: 0 }
+        - { name: Yza, score: 0 }
+      kapamilya:
+        - { name: Gehlee, score: 6, result: winner }
+        - { name: Nathan, score: 1 }
+        - { name: Daniela, score: 1 }
+        - { name: Eugene, score: 0 }
+        - { name: Jeo, score: 0 }
+        - { name: Lorelaine, score: 0 }
+        - { name: Primo, score: 0 }
+        - { name: Race, score: 0 }
+        - { name: Victoria, score: 0 }
+
 
 sponsored_tasks:
   - id: 1

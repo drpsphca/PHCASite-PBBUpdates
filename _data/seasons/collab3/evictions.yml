@@ -43,3 +43,18 @@
     - { id: shea-valerio, label: "Shea", percent: 24.57, result: evicted }
     - { id: raheel-bhyria, label: "Raheel", percent: 27.38, result: evicted }
   evicted: [shea-valerio, raheel-bhyria]
+- week: 8
+  day: 57
+  date: "2026-12-19"
+  vote_type: save
+  desk_state: started         # started | partial | eviction_night | closed_tally | closed_revealed
+  results_as_of: "2026-12-13T17:55:00+08:00"
+  note: One Kapuso and One Kapamilya will be evicted from the Big Brother house.
+  nominated:
+    - { id: kapamilya-a, label: "Kapamilya A", percent: 0.00, result: pending }
+    - { id: kapamilya-b, label: "Kapamilya B", percent: 0.00, result: pending }
+    - { id: kapamilya-c, label: "Kapamilya C", percent: 0.00, result: pending }
+    - { id: kapuso-a, label: "Kapuso A", percent: 0.00, result: pending }
+    - { id: kapuso-b, label: "Kapuso B", percent: 0.00, result: pending }
+    - { id: kapuso-c, label: "Kapuso C", percent: 0.00, result: pending }
+  evicted: []

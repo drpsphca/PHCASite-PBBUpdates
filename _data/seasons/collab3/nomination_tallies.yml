@@ -71,3 +71,29 @@
     - { id: ronnie-pasamba, label: Ligtask Winner, state: ineligible }
     - { id: lans-nagal, label: Ligtask Winner, state: ineligible }
     - { id: nathan-garcia, label: Ligtask Winner, state: ineligible }
+
+- id: 4
+  title: 4th Nomination
+  week: 8
+  method: House vote, repeat offenders, and Ligtask
+  note: | 
+    Primo Alterado was automatically nominated over repeated violations against talking about nominations.
+  entries:
+    - { id: primo-alterado, label: Nominated, state: nominated }
+    - { id: daniela-stranner, label: 18 points, state: nominated }
+    - { id: race-matias, label: 5 points, state: nominated }
+    - { id: ronnie-pasamba, label: 13 points, state: nominated }
+    - { id: lexi-gonzales, label: 5 points, state: nominated }
+    - { id: bela-arcal, label: 4 points, state: nominated }
+    - { id: lorelaine-sanosa, label: 5 points, state: not_nominated }
+    - { id: eugene-reggio, label: 2 points, state: not_nominated }
+    - { id: jeo-ong, label: 0 points, state: not_nominated }
+    - { id: nathan-garcia, label: 0 points, state: not_nominated }
+    - { id: victoria-vargas, label: 0 points, state: not_nominated }
+    - { id: yza-uy, label: 1 points, state: not_nominated }
+    - { id: anthony-constantino, label: 1 points, state: not_nominated }
+    - { id: allen-ansay, label: 0 points, state: not_nominated }
+    - { id: mikee-quintos, label: 0 points, state: not_nominated }
+    - { id: winwyn-marquez, label: 0 points, state: not_nominated }
+    - { id: gehlee-dangca, label: Ligtask Winner, state: ineligible }
+    - { id: lans-nagal, label: Ligtask Winner, state: ineligible }
