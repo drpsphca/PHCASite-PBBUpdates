@@ -222,7 +222,7 @@ sponsored_tasks:
     sponsor: "You Glow Babe"
     title: "You Glow Babe Soap Bar Challenge"
     mechanics: |
-      Each team has two pairs who take turns transferring seven boxes that form a horizontal tower, with the soap prop in the center. Using only their palms on opposite ends of the tower, each pair must pass through an obstacle course. At the finish line, place the soap prop in the basket, hold a heart pose for three seconds, and say: "Together, we glow with You Glow Babe!" The team with the most successful transfers within five minutes wins.
+      Each team has two pairs who take turns transferring seven boxes that form a horizontal tower, with the soap prop in the center. Using only their palms on opposite ends of the tower, each pair must pass through an obstacle course. At the finish line, place the soap prop in the basket, hold a heart pose for three seconds, and say, Together, we glow with You Glow Babe! The team with the most successful transfers within five minutes wins.
     teams:
       - { name: "Team Babe", members: ["Bela", "Nathan", "Daniela", "Raheel"], bars: 6, result: winner }
       - { name: "Team Glow", members: ["Gehlee", "Winwyn", "Jeo", "Ronnie"], bars: 3 }
