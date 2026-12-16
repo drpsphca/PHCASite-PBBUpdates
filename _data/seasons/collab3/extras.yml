@@ -171,6 +171,7 @@ sponsored_tasks:
       - { name: "Fresh Pair BeMo", members: ["Bela", "Primo"] }
     result: "Twins won with 1 min. 48 secs."
     date: "2026-11-25"
+
   - id: 2
     sponsor: "Energen"
     title: "Fill the Energen Cup Challenge"
@@ -180,6 +181,7 @@ sponsored_tasks:
       - { name: "Team Chocolate", members: ["Primo", "Gehlee", "Anthony", "Bela"] }
     result: "Team Chocolate won with 2 mins. 9 secs."
     date: "2026-12-02"
+
   - id: 3
     sponsor: "555 Tuna"
     title: "555 Tuna Rekta Sa Jingle Challenge"
@@ -189,6 +191,7 @@ sponsored_tasks:
       - { name: "Tuna Fight" }
     result: "Singko Sa Tuna wins the challenge."
     date: "2026-12-04"
+
   - id: 4
     sponsor: "Domino's Pizza"
     title: "Domino's Pizza Pasa-Picha Challenge"
@@ -198,6 +201,7 @@ sponsored_tasks:
       - { name: "Team Pasa", members: ["Bela", "Gehlee", "Allen"], boxes: 11 }
     result: "Team Picha won with 13 boxes."
     date: "2026-12-05"
+
   - id: 5
     sponsor: "IKEA"
     title: "IKEA One Piece at a Time Challenge"
@@ -207,25 +211,29 @@ sponsored_tasks:
       - { name: "Team Yellow", members: ["Gehlee", "Jeo", "Winwyn"], result: winner }
     result: "Team Yellow won with a score of 94%."
     date: "2026-12-08"
+
   - id: 6
     sponsor: "AquaFlask"
     title: "AquaFlask Perfect Pair"
     mechanics: "Each pair will have their own dance challenge performing within the dance floor while placing their AquaFlask Aquasip Tumblers within the Perfect Pair Podium. If it lights up, the dance move will start."
     date: "2026-12-09"
+
   - id: 7
     sponsor: "You Glow Babe"
     title: "You Glow Babe Soap Bar Challenge"
-    mechanics: "Each team has two pairs who take turns transferring seven boxes that form a horizontal tower, with the soap prop in the center. Using only their palms on opposite ends of the tower, each pair must pass through an obstacle course. At the finish line, place the soap prop in the basket, hold a heart pose for three seconds, and say: \"Together, we glow with You Glow Babe!\" The team with the most successful transfers within five minutes wins."
-    date: "2026-12-09"
+    mechanics: |
+    Each team has two pairs who take turns transferring seven boxes that form a horizontal tower, with the soap prop in the center. Using only their palms on opposite ends of the tower, each pair must pass through an obstacle course. At the finish line, place the soap prop in the basket, hold a heart pose for three seconds, and say: "Together, we glow with You Glow Babe!" The team with the most successful transfers within five minutes wins.
     teams:
       - { name: "Team Babe", members: ["Bela", "Nathan", "Daniela", "Raheel"], bars: 6, result: winner }
       - { name: "Team Glow", members: ["Gehlee", "Winwyn", "Jeo", "Ronnie"], bars: 3 }
     result: "Team Babe won with 6 bars."
     date: "2026-12-14"
+
   - id: 8
     sponsor: "Fudgee Barr"
     title: "Fudgee Barr Christmas Dessert Make-O-BARR Challenge"
-    mechanics: "Each group is shown a Christmas house to memorize and recreate using Fudgee Barr and other dessert ingredients within 20 minutes. The group that builds the most similar and tastiest Christmas house wins. The group that lights the Fudgee Barr parol wins a special prize. Judged by Ryan Bang."
+    mechanics: |
+    Each group is shown a Christmas house to memorize and recreate using Fudgee Barr and other dessert ingredients within 20 minutes. The group that builds the most similar and tastiest Christmas house wins. The group that lights the Fudgee Barr parol wins a special prize. Judged by Ryan Bang.
     teams:
       - { name: "Team O-Barr Sa Saya", members: ["Lorelaine", "Bela", "Yza", "Jeo"] }
       - { name: "Team O-Barr Sa Sarap", members: ["Allen", "Nathan", "Lexi", "Gehlee"], result: winner }
