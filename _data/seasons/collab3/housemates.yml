@@ -8,7 +8,7 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 12
 
@@ -36,7 +36,7 @@
   pair_id: null
   day_entered: 1
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 25
 
@@ -138,34 +138,6 @@
   place: 0
   nomination_points: 0
 
-- id: ronnie-pasamba
-  name: Ronnie Pasamba
-  display_name: Ronnie
-  moniker: Ang Varsity Cutie ng Bulacan
-  age_on_entry: 0
-  hometown: Bulacan
-  type: Kapuso
-  pair_id: null
-  day_entered: 23
-  day_exited: null
-  status: nominated
-  place: 0
-  nomination_points: 13
-
-- id: daniela-stranner
-  name: Daniela Stranner
-  display_name: Daniela
-  moniker: Ang Sassy Cabalen ng Pampanga
-  age_on_entry: 0
-  hometown: Pampanga
-  type: Kapamilya
-  pair_id: null
-  day_entered: 23
-  day_exited: null
-  status: nominated
-  place: 0
-  nomination_points: 18
-
 - id: lorelaine-sanosa
   name: Lorelaine Sañosa
   display_name: Lorelaine
@@ -218,7 +190,7 @@
   pair_id: null
   day_entered: 30
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 14
 
@@ -232,7 +204,7 @@
   pair_id: null
   day_entered: 30
   day_exited: null
-  status: nominated
+  status: safe
   place: 0
   nomination_points: 7
 
@@ -263,6 +235,34 @@
   status: evicted
   place: 0
   nomination_points: 0
+
+- id: daniela-stranner
+  name: Daniela Stranner
+  display_name: Daniela
+  moniker: Ang Sassy Cabalen ng Pampanga
+  age_on_entry: 0
+  hometown: Pampanga
+  type: Kapamilya
+  pair_id: null
+  day_entered: 23
+  day_exited: 57
+  status: evicted
+  place: 8
+  nomination_points: 18
+
+- id: ronnie-pasamba
+  name: Ronnie Pasamba
+  display_name: Ronnie
+  moniker: Ang Varsity Cutie ng Bulacan
+  age_on_entry: 0
+  hometown: Bulacan
+  type: Kapuso
+  pair_id: null
+  day_entered: 23
+  day_exited: 57
+  status: evicted
+  place: 7
+  nomination_points: 13
 
 - id: raheel-bhyria
   name: Raheel Bhyria

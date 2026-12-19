@@ -240,6 +240,26 @@ sponsored_tasks:
     result: "Team O-Barr Sa Sarap won."
     date: "2026-12-16"
 
+  - id: 9
+    sponsor: "Doowee Donut"
+    title: "Doowee Donut Checkers Challenge"
+    mechanics: "Housemates are divided into Team Strawberry and Team Choco. Using giant Doowee Donuts as pieces on a life-sized checkers board, the first team to capture all of the opponent's donuts or prevent them from making a move wins."
+    teams:
+      - { name: "Team Strawberry", members: ["Anthony", "Bela", "Jeo", "Daniela"] }
+      - { name: "Team Choco", members: ["Winwyn", "Nathan", "Ronnie", "Lorelaine"], result: winner }
+    result: "Team Choco won."
+    date: "2026-12-18"
+
+  - id: 10
+    sponsor: "Domino's Pizza"
+    title: "Domino's Pizza Bato-Bato Pizza"
+    mechanics: "One player from each team runs to the center to grab a Domino's Pizza pillow. When they meet, they play rock-paper-scissors. The winner brings the pillow to the opponent's base. Both players return to their base and face each other again. The team with the most points wins."
+    teams:
+      - { name: "Team Red", members: ["Bela", "Jeo", "Lexi", "Nathan"], points: 12, result: winner }
+      - { name: "Team Blue", members: ["Gehlee", "Mikee", "Ronnie", "Race"], points: 11 }
+    result: "Team Red won with 12 points vs. Team Blue with 11 points."
+    date: "2026-12-19"
+
 maya:
   - id: 1
     date: "2026-11-22"
