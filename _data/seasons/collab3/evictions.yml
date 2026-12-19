@@ -51,10 +51,10 @@
   results_as_of: "2026-12-19T18:45:00+08:00"
   note: One Kapuso and One Kapamilya will be evicted from the Big Brother house.
   nominated:
-    - { id: primo-alterado, label: "Primo", percent: 41.00, result: saved }
-    - { id: race-matias, label: "Race", percent: 38.87, result: saved }
+    - { id: primo-alterado, label: "Primo", percent: 41.23, result: saved }
+    - { id: race-matias, label: "Race", percent: 39.66, result: saved }
     - { id: bela-arcal, label: "Bela", percent: 73.81, result: saved }
     - { id: lexi-gonzales, label: "Lexi", percent: 19.59, result: saved }
-    - { id: daniela-stranner, label: "Daniela", percent: 20.13, result: evicted }
+    - { id: daniela-stranner, label: "Daniela", percent: 19.12, result: evicted }
     - { id: ronnie-pasamba, label: "Ronnie", percent: 6.60, result: evicted }
   evicted: []
