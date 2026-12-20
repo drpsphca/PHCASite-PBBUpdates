@@ -222,6 +222,34 @@
   place: 0
   nomination_points: 2
 
+- id: ahtisa-manalo
+  name: Ahtisa Manalo
+  display_name: Ahtisa
+  moniker: Ang Queen Ate of the Universe ng Quezon
+  age_on_entry: 0
+  hometown: Quezon Province
+  type: Kapuso
+  pair_id: null
+  day_entered: 58
+  day_exited: null
+  status: safe
+  place: 0
+  nomination_points: 0
+
+- id: andre-flores
+  name: Andre Flores
+  display_name: Andre
+  moniker: Ang Hooptimistic Nego-Son-te ng Cebu
+  age_on_entry: 0
+  hometown: Cebu
+  type: Kapamilya
+  pair_id: null
+  day_entered: 58
+  day_exited: null
+  status: safe
+  place: 0
+  nomination_points: 0
+
 - id: robbie-jaworski
   name: Robbie Jaworski
   display_name: Robbie
