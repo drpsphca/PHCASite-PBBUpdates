@@ -263,10 +263,10 @@ sponsored_tasks:
   - id: 11
     sponsor: "Konjac Zero"
     title: "Rice It Up with Konjac Zero"
-    mechanics: "Housemates are divided into two groups: Team Allen and Team Mikee. Each group draws a dish they must cook along with one mystery ingredient. Within the given time, they must cook their dish using Konjac Zero Shirataki Rice and their mystery ingredient. Judging criteria is based on Taste, Creativity, Presentation, and Teamwork."
+    mechanics: "Housemates are divided into two groups, Team Allen and Team Mikee. Each group draws a dish they must cook along with one mystery ingredient. Within the given time, they must cook their dish using Konjac Zero Shirataki Rice and their mystery ingredient. Judging criteria is based on Taste, Creativity, Presentation, and Teamwork."
     teams:
       - { name: "Team Allen", members: ["Allen", "Jeo", "Bela", "Gehlee"], result: winner }
-      - { name: "Team Mikee", members: ["Anthony", "Mikee", "Victoria", "Primo"] }
+      - { name: "Team Mikee", members: ["Mikee", "Anthony", "Victoria", "Primo"] }
     result: "Team Allen won."
     date: "2026-12-22"
 
